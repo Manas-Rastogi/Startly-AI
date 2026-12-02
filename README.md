@@ -30,7 +30,7 @@ StartlyAI automates the whole process. It:
 - Collects employee and public contact information
 - Stores everything in MongoDB, ready to use
 
----
+---------------------------------------------------
 
 ## ⚙️ How It Works
 
