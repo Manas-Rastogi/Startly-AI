@@ -9,7 +9,7 @@ StartlyAI automatically finds **newly funded startups** and collects their **com
 ![Groq](https://img.shields.io/badge/Groq-AI-orange)
 ![Tavily](https://img.shields.io/badge/Tavily-Search-purple)
 
----
+---------------------------------------------------
 
 ## 📌 The Problem
 
